@@ -1,6 +1,6 @@
 import pytest
 
-from virus_diag.utils import metrics
+from utils import metrics
 
 
 def test_confusion_matrix():

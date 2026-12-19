@@ -1,13 +1,13 @@
 import numpy as np
 import pytest
 
-from virus_diag.core.clinical_predictor import ClinicalPredictor
-from virus_diag.core.gradient_boosting import GradientBoostingModel
-from virus_diag.core.logistic_regression import LogisticRegressionModel
-from virus_diag.core.neural_network import NeuralNetworkModel
-from virus_diag.core.RandomForestModel import RandomForestModel
-from virus_diag.pipeline.evaluator import Evaluator
-from virus_diag.pipeline.trainer import Trainer
+from core.clinical_predictor import ClinicalPredictor
+from core.gradient_boosting import GradientBoostingModel
+from core.logistic_regression import LogisticRegressionModel
+from core.neural_network import NeuralNetworkModel
+from core.RandomForestModel import RandomForestModel
+from pipeline.evaluator import Evaluator
+from pipeline.trainer import Trainer
 
 MODEL_CLASSES = [
     LogisticRegressionModel,

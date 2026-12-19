@@ -1,7 +1,7 @@
-from virus_diag.app.api import DiagnosisAPI
-from virus_diag.core.clinical_predictor import ClinicalPredictor
-from virus_diag.pipeline.trainer import Trainer
-from virus_diag.utils.preprocessing import FEATURES
+from app.api import DiagnosisAPI
+from core.clinical_predictor import ClinicalPredictor
+from pipeline.trainer import Trainer
+from utils.preprocessing import FEATURES
 
 
 def _api():

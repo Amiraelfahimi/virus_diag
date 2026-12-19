@@ -4,8 +4,8 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-from virus_diag.core.model import BaseModel
-from virus_diag.utils.preprocessing import to_array
+from core.model import BaseModel
+from utils.preprocessing import to_array
 
 
 class GradientBoostingModel(BaseModel):

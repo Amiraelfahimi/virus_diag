@@ -1,15 +1,15 @@
 """API HTTP minimale (bibliothèque standard) autour de ClinicalPredictor.
 
-Lancement : python -m virus_diag.app.api
+Lancement : python -m app.api
 Requête   : POST /diagnose avec un JSON contenant les 6 variables patient.
 Jeu de données synthétique : usage pédagogique uniquement.
 """
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-from virus_diag.core.clinical_predictor import ClinicalPredictor
-from virus_diag.pipeline.trainer import Trainer
-from virus_diag.utils.preprocessing import FEATURES
+from core.clinical_predictor import ClinicalPredictor
+from pipeline.trainer import Trainer
+from utils.preprocessing import FEATURES
 
 
 class DiagnosisAPI:

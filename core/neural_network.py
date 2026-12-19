@@ -1,10 +1,10 @@
 """Petit réseau de neurones (1 couche cachée) écrit avec numpy."""
 import numpy as np
 
-from virus_diag.core.model import BaseModel
-from virus_diag.core.optimizer import Adam
-from virus_diag.core.logistic_regression import sigmoid
-from virus_diag.utils.preprocessing import Standardizer, to_array
+from core.model import BaseModel
+from core.optimizer import Adam
+from core.logistic_regression import sigmoid
+from utils.preprocessing import Standardizer, to_array
 
 
 class NeuralNetworkModel(BaseModel):

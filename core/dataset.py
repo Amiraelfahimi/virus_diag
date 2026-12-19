@@ -3,9 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-
-from virus_diag.utils.preprocessing import FEATURES, clean
-
+from utils.preprocessing import FEATURES, clean
 DEFAULT_PATH = Path(__file__).resolve().parents[1] / "data" / "patient_data.csv"
 
 

@@ -1,4 +1,4 @@
-"""Point d'entrée de virus_diag.
+"""Point d'entrée de
 
 Depuis le dossier virus_diag/ :
     python main.py train                      # entraîne + évalue (régression logistique)
@@ -16,12 +16,12 @@ from pathlib import Path
 # Permet de lancer "python main.py" depuis virus_diag/ (ajoute le dossier parent au path)
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from virus_diag.core.clinical_predictor import ClinicalPredictor
-from virus_diag.core.logistic_regression import LogisticRegressionModel
-from virus_diag.core.neural_network import NeuralNetworkModel
-from virus_diag.pipeline.evaluator import Evaluator
-from virus_diag.pipeline.trainer import Trainer
-from virus_diag.utils.preprocessing import FEATURES
+from core.clinical_predictor import ClinicalPredictor
+from core.logistic_regression import LogisticRegressionModel
+from core.neural_network import NeuralNetworkModel
+from pipeline.evaluator import Evaluator
+from pipeline.trainer import Trainer
+from utils.preprocessing import FEATURES
 
 MODELS = {"logistic": LogisticRegressionModel, "neural": NeuralNetworkModel}
 
@@ -60,8 +60,8 @@ def main():
         patient = {f: getattr(args, f) for f in FEATURES}
         print("Diagnostic :", ClinicalPredictor(model).diagnose(patient))
     elif args.cmd == "data":
-        from virus_diag.core.dataset import PatientDataset
-        from virus_diag.utils.preprocessing import Standardizer, to_array
+        from core.dataset import PatientDataset
+        from utils.preprocessing import Standardizer, to_array
         ds = PatientDataset()
         info = ds.summary()
         print(f"Patients : {info['n_patients']} | taux d'infectés : {info['taux_infectes']:.1%}")
@@ -72,10 +72,10 @@ def main():
         print("Après standardisation (train) : moyenne ≈", Z.mean(axis=0).round(2),
               "| écart-type ≈", Z.std(axis=0).round(2))
     elif args.cmd == "demo":
-        from virus_diag.app.interface_clinique import main as demo
+        from app.interface_clinique import main as demo
         demo()
     elif args.cmd == "api":
-        from virus_diag.app.api import serve
+        from app.api import serve
         serve(args.port)
 
 
