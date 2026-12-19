@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from virus_diag.utils.preprocessing import FEATURES, Standardizer, clean, to_array
+from utils.preprocessing import FEATURES, Standardizer, clean, to_array
 
 
 def test_clean_drops_missing_values():

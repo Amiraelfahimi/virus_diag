@@ -1,11 +1,11 @@
 """Interface clinique en ligne de commande (démo pédagogique).
 
-Lancement : python -m virus_diag.app.interface_clinique
+Lancement : python -m app.interface_clinique
 """
-from virus_diag.core.clinical_predictor import ClinicalPredictor
-from virus_diag.pipeline.evaluator import Evaluator
-from virus_diag.pipeline.trainer import Trainer
-from virus_diag.utils.preprocessing import FEATURES
+from core.clinical_predictor import ClinicalPredictor
+from pipeline.evaluator import Evaluator
+from pipeline.trainer import Trainer
+from utils.preprocessing import FEATURES
 
 
 def saisir_patient():

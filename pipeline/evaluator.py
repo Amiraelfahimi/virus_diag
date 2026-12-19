@@ -1,5 +1,5 @@
 """Evaluator : mesure la qualité d'un modèle entraîné."""
-from virus_diag.utils import metrics
+from utils import metrics
 
 
 class Evaluator:

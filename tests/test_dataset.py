@@ -1,5 +1,5 @@
-from virus_diag.core.dataset import PatientDataset
-from virus_diag.utils.preprocessing import FEATURES
+from core.dataset import PatientDataset
+from utils.preprocessing import FEATURES
 
 
 def test_dataset_loads():

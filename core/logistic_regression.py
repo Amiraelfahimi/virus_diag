@@ -1,9 +1,9 @@
 """Régression logistique écrite avec numpy (descente de gradient)."""
 import numpy as np
 
-from virus_diag.core.model import BaseModel
-from virus_diag.core.optimizer import GradientDescent
-from virus_diag.utils.preprocessing import Standardizer, to_array
+from core.model import BaseModel
+from core.optimizer import GradientDescent
+from utils.preprocessing import Standardizer, to_array
 
 
 def sigmoid(z):
