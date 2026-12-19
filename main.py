@@ -1,4 +1,4 @@
-"""Point d'entrée de 
+"""Point d'entrée de
 
 Depuis le dossier virus_diag/ :
     python main.py train                      # entraîne + évalue (régression logistique)

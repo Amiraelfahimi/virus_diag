@@ -1,6 +1,7 @@
 
 from core.clinical_predictor import ClinicalPredictor
 
+
 class VirusDiagnosisSystem:
     def __init__(
         self,
